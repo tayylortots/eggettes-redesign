@@ -82,18 +82,18 @@ export default function Footer({ v }) {
                   <svg aria-hidden="true" viewBox="-85 -75 170 165" style={{ display: 'block', width: '76%', margin: '0 auto' }}>
                     <g transform="translate(0 -6) scale(1)">
                       <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                      <clipPath id="e73688170">
+                      <clipPath id="e86398750">
                         <circle cx="-48" cy="0" r="29" />
                       </clipPath>
-                      <g clipPath="url(#e73688170)">
+                      <g clipPath="url(#e86398750)">
                         <ellipse className="pupil" data-r="15.1" cx="-32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                       </g>
                       <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                       <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                      <clipPath id="e73688171">
+                      <clipPath id="e86398751">
                         <circle cx="48" cy="0" r="29" />
                       </clipPath>
-                      <g clipPath="url(#e73688171)">
+                      <g clipPath="url(#e86398751)">
                         <ellipse className="pupil" data-r="15.1" cx="63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                       </g>
                       <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />

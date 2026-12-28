@@ -23,7 +23,7 @@ export default function What({ v }) {
                 </g>
               </svg>
             </span>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 3.2vw, 40px)', lineHeight: '1.1', color: '#CF2E24' }}>gai</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 3.2vw, 40px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>gai</span>
             <svg aria-hidden="true" viewBox="0 0 80 34" style={{ display: 'block', width: 'clamp(44px, 5vw, 70px)', height: 'auto' }}>
               <path d="M8 8H72" fill="none" stroke="#CF2E24" strokeWidth="7" strokeLinecap="round" />
             </svg>
@@ -39,7 +39,7 @@ export default function What({ v }) {
                 </g>
               </svg>
             </span>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 3.2vw, 40px)', lineHeight: '1.1', color: '#CF2E24' }}>daan</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 3.2vw, 40px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>daan</span>
             <svg aria-hidden="true" viewBox="0 0 80 34" style={{ display: 'block', width: 'clamp(44px, 5vw, 70px)', height: 'auto' }}>
               <path d="M8 27Q40 27 72 7" fill="none" stroke="#CF2E24" strokeWidth="7" strokeLinecap="round" />
             </svg>
@@ -55,7 +55,7 @@ export default function What({ v }) {
                 </g>
               </svg>
             </span>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 3.2vw, 40px)', lineHeight: '1.1', color: '#CF2E24' }}>jai</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 3.2vw, 40px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>jai</span>
             <svg aria-hidden="true" viewBox="0 0 80 34" style={{ display: 'block', width: 'clamp(44px, 5vw, 70px)', height: 'auto' }}>
               <path d="M8 27Q40 27 72 7" fill="none" stroke="#CF2E24" strokeWidth="7" strokeLinecap="round" />
             </svg>

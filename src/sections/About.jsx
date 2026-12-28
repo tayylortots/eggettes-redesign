@@ -25,18 +25,18 @@ export default function About({ v }) {
               <path d="M300.0 114.0L309.2 114.5L323.0 117.4L336.8 122.6L350.5 130.2L364.2 139.9L377.6 151.8L390.7 165.5L403.1 181.0L414.8 198.0L425.3 216.3L434.5 235.6L439.7 248.9L445.9 269.3L448.9 283.1L451.5 303.8L451.9 317.5L450.5 337.8L448.2 350.9L444.7 363.7L440.2 376.0L434.6 387.8L427.9 399.0L420.3 409.5L407.2 423.8L397.4 432.4L386.9 440.1L375.7 446.8L357.9 455.1L345.5 459.4L332.7 462.6L319.7 464.8L300.0 466.0L280.3 464.8L267.3 462.6L254.5 459.4L242.1 455.1L224.3 446.8L213.1 440.1L202.6 432.4L192.8 423.8L179.7 409.5L172.1 399.0L165.4 387.8L159.8 376.0L155.3 363.7L151.8 350.9L149.5 337.8L148.1 317.5L148.5 303.8L151.1 283.1L154.1 269.3L160.3 248.9L165.5 235.6L174.7 216.3L185.2 198.0L196.9 181.0L209.3 165.5L222.4 151.8L235.8 139.9L249.5 130.2L263.2 122.6L277.0 117.4L290.8 114.5Z" fill="#FFCB52" />
               <g transform="translate(306 272) scale(1)">
                 <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e30282330a15">
+                <clipPath id="e88032050a15">
                   <circle cx="-48" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e30282330a15)">
+                <g clipPath="url(#e88032050a15)">
                   <ellipse className="pupil" data-r="15.1" cx="-32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                 <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e30282331a15">
+                <clipPath id="e88032051a15">
                   <circle cx="48" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e30282331a15)">
+                <g clipPath="url(#e88032051a15)">
                   <ellipse className="pupil" data-r="15.1" cx="63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
@@ -48,7 +48,7 @@ export default function About({ v }) {
               <path d="M363.7 325.9L358.5 329.5L355.5 332.5L351.9 337.7L350.3 341.7L349.3 345.8L349.1 352.1L350.3 358.3L351.9 362.3L355.5 367.5L361.9 373.0L379.1 381.0L391.9 386.1L405.9 391.2L430.3 398.1L452.2 401.9L465.3 402.9L483.8 402.3L495.2 400.6L504.0 398.3L512.2 395.4L519.9 391.9L527.0 387.9L533.6 383.2L541.1 376.9L551.4 365.1L559.7 351.8L563.1 344.7L568.2 331.5L572.2 316.0L575.2 295.3L576.2 274.5L575.4 253.6L578.1 248.4L579.6 241.6L579.0 234.5L576.3 227.0L591.7 201.9L592.5 199.3L592.6 196.6L591.1 192.1L588.8 189.5L585.8 187.8L581.8 187.1L578.4 187.8L574.5 190.4L567.4 201.3L565.6 201.7L564.8 200.6L564.1 181.7L563.4 178.3L561.7 175.4L559.7 173.5L556.6 172.0L553.3 171.5L550.5 172.0L547.4 173.5L545.1 175.9L543.6 179.0L543.1 182.4L543.8 201.3L543.0 202.5L541.1 202.2L533.4 191.9L529.2 189.5L525.8 189.1L522.5 189.8L519.5 191.5L517.0 194.7L515.7 199.3L516.0 202.0L517.0 204.6L534.2 228.5L532.0 236.1L531.7 240.8L533.0 247.8L534.9 252.0L537.0 255.1L535.9 279.3L534.4 290.5L532.2 301.5L529.1 312.2L525.4 321.4L520.9 329.8L515.8 336.8L510.0 342.4L503.3 346.9L495.6 350.2L486.1 352.3L474.3 353.0L460.2 351.7L443.0 347.9L423.4 341.5L400.7 332.0L386.3 325.1L382.3 323.7L376.0 323.0L371.8 323.3Z" fill="#FFCB52" />
               <path d="M575.7 258.1L575.4 253.6L578.1 248.4L579.6 241.5L579.0 234.5L576.3 226.9L591.4 202.5L592.6 198.7L592.3 195.2L590.7 191.5L587.7 188.7L583.8 187.2L579.7 187.4L576.6 188.7L574.5 190.4L567.4 201.3L565.5 201.6L564.8 200.6L564.1 181.7L563.4 178.3L561.7 175.3L559.1 173.1L556.0 171.8L553.2 171.6L549.9 172.2L546.9 173.9L545.0 176.0L543.6 179.0L543.1 182.4L543.8 201.3L543.1 202.4L541.1 202.2L533.3 191.8L531.1 190.3L527.9 189.2L523.8 189.4L520.1 191.1L517.3 194.1L515.9 197.9L515.9 201.4L517.4 205.2L534.1 228.4L532.0 236.2L531.9 243.2L533.8 249.9L537.0 255.1L537.0 259.5" fill="none" stroke="#CF2E24" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', lineHeight: '1.1', color: '#CF2E24' }}>Egg</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>Egg</span>
           </button>
           <button type="button" onClick={v.poke_boba} aria-label="Poke Boba" className="castcard" style={{ position: 'relative', minWidth: '0', padding: 'var(--card2)', border: '0', borderRadius: '32px', background: '#FFCB52', cursor: 'pointer', fontFamily: 'inherit', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
             {v.say_boba && (
@@ -83,18 +83,18 @@ export default function About({ v }) {
               <circle cx="375" cy="394" r="12.5" fill="#CF2E24" />
               <g transform="translate(300 232) scale(1)">
                 <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e55186050a16">
+                <clipPath id="e63268320a16">
                   <circle cx="-48" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e55186050a16)">
+                <g clipPath="url(#e63268320a16)">
                   <ellipse className="pupil" data-r="15.1" cx="-63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                 <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e55186051a16">
+                <clipPath id="e63268321a16">
                   <circle cx="48" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e55186051a16)">
+                <g clipPath="url(#e63268321a16)">
                   <ellipse className="pupil" data-r="15.1" cx="32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
@@ -108,7 +108,7 @@ export default function About({ v }) {
               <path d="M330 118L352 22L400 10" fill="none" stroke="#CF2E24" strokeWidth="26" strokeLinecap="round" strokeLinejoin="round" />
               <rect x="142" y="100" width="316" height="44" rx="22" fill="#CF2E24" />
             </svg>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', lineHeight: '1.1', color: '#CF2E24' }}>Boba</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>Boba</span>
           </button>
           <button type="button" onClick={v.poke_fish} aria-label="Poke Fish Ball" className="castcard" style={{ position: 'relative', minWidth: '0', padding: 'var(--card2)', border: '0', borderRadius: '32px', background: '#FFE7B0', cursor: 'pointer', fontFamily: 'inherit', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
             {v.say_fish && (
@@ -128,18 +128,18 @@ export default function About({ v }) {
               <path d="M238.0 238.0L255.2 243.7L269.0 247.0L286.2 249.4L300.0 250.0L317.2 249.1L331.0 247.0L344.8 243.7L362.0 238.0M244.0 394.0L259.6 399.3L272.0 402.2L287.6 404.5L300.0 405.0L312.4 404.5L328.0 402.2L340.4 399.3L356.0 394.0" fill="none" stroke="#FFF7EC" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
               <g transform="translate(300 130) scale(1)">
                 <circle cx="-43" cy="0" r="27" fill="#FFFFFF" />
-                <clipPath id="e22135790a17">
+                <clipPath id="e77344860a17">
                   <circle cx="-43" cy="0" r="27" />
                 </clipPath>
-                <g clipPath="url(#e22135790a17)">
+                <g clipPath="url(#e77344860a17)">
                   <ellipse className="pupil" data-r="14.0" cx="-29.0" cy="0" rx="16.7" ry="21.6" fill="#7A130C" />
                 </g>
                 <path d="M-62 -40Q-43 -54 -24 -39" fill="none" stroke="#FFF7EC" strokeWidth="6.5" strokeLinecap="round" />
                 <circle cx="43" cy="0" r="27" fill="#FFFFFF" />
-                <clipPath id="e22135791a17">
+                <clipPath id="e77344861a17">
                   <circle cx="43" cy="0" r="27" />
                 </clipPath>
-                <g clipPath="url(#e22135791a17)">
+                <g clipPath="url(#e77344861a17)">
                   <ellipse className="pupil" data-r="14.0" cx="57.0" cy="0" rx="16.7" ry="21.6" fill="#7A130C" />
                 </g>
                 <path d="M24 -46Q43 -65 62 -46" fill="none" stroke="#FFF7EC" strokeWidth="6.5" strokeLinecap="round" />
@@ -151,7 +151,7 @@ export default function About({ v }) {
               <path d="M477.7 277.7L471.2 284.1L467.4 286.9L458.7 291.9L448.1 296.0L435.3 298.9L419.9 300.3L402.1 300.0L391.5 299.0L364.0 295.0L359.8 295.3L353.7 297.1L348.1 300.2L344.9 302.9L342.2 306.1L339.1 311.7L337.3 317.8L337.0 322.0L337.3 326.2L339.1 332.3L343.5 339.5L348.1 343.8L353.7 346.9L359.8 348.7L386.6 351.9L400.0 352.6L422.9 352.0L443.2 349.1L453.5 346.7L464.9 343.0L473.9 339.3L488.2 331.3L496.8 325.1L503.2 319.4L513.1 308.4L518.9 300.2L526.5 285.9L531.4 272.4L535.0 256.5L536.7 242.0L536.9 227.2L535.8 212.4L531.9 189.9L525.7 168.5L527.0 162.7L526.6 155.7L524.2 149.1L519.6 142.6L527.9 115.1L528.1 111.0L526.3 106.6L522.7 103.4L518.1 102.1L514.0 102.8L511.1 104.5L508.8 107.0L504.5 120.0L503.7 120.8L502.5 120.8L501.7 119.8L495.1 99.4L491.6 96.0L489.1 94.9L486.5 94.5L483.1 94.9L479.4 96.9L476.9 100.0L475.8 103.3L475.9 107.3L481.6 126.0L481.2 127.5L479.3 127.7L469.1 119.7L466.5 118.7L463.8 118.5L459.9 119.4L457.0 121.4L454.7 124.7L453.7 128.7L454.4 132.7L456.6 136.2L479.4 154.9L479.2 162.8L480.1 167.5L483.2 173.8L486.1 177.4L489.1 179.9L492.9 197.7L494.4 209.1L495.0 220.6L494.6 232.1L493.2 243.1L490.8 252.9L487.4 262.3L483.0 270.5Z" fill="#CF2E24" />
               <path d="M527.1 172.7L525.7 168.5L527.0 162.7L526.6 155.7L524.2 149.1L519.6 142.4L527.9 115.0L528.1 111.0L527.0 107.7L524.4 104.5L520.8 102.6L516.7 102.2L512.8 103.4L510.5 105.0L508.5 107.6L504.5 120.0L502.7 120.8L501.7 120.0L496.2 101.9L494.7 98.8L492.3 96.4L489.2 94.9L485.8 94.5L483.1 94.9L480.0 96.4L478.0 98.3L476.3 101.3L475.6 104.6L476.1 108.0L481.6 126.1L481.3 127.3L479.3 127.7L469.1 119.7L466.5 118.7L463.2 118.5L459.2 119.7L456.1 122.3L454.2 125.9L453.8 130.0L454.7 133.4L457.1 136.6L479.3 154.7L479.2 162.9L480.9 169.6L484.5 175.7L489.1 179.9L490.2 184.1" fill="none" stroke="#FFF7EC" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', lineHeight: '1.1', color: '#CF2E24' }}>Fish Ball</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>Fish Ball</span>
           </button>
           <button type="button" onClick={v.poke_waffle} aria-label="Poke Waffle" className="castcard" style={{ position: 'relative', minWidth: '0', padding: 'var(--card2)', border: '0', borderRadius: '32px', background: '#FFF7EC', cursor: 'pointer', fontFamily: 'inherit', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
             {v.say_waffle && (
@@ -186,33 +186,33 @@ export default function About({ v }) {
               </g>
               <g transform="translate(300 124.13788799999998) scale(1)">
                 <circle cx="-48.4" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e37079860a18">
+                <clipPath id="e13575100a18">
                   <circle cx="-48.4" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e37079860a18)">
+                <g clipPath="url(#e13575100a18)">
                   <ellipse className="pupil" data-r="15.1" cx="-33.3" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <circle cx="48.4" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e37079861a18">
+                <clipPath id="e13575101a18">
                   <circle cx="48.4" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e37079861a18)">
+                <g clipPath="url(#e13575101a18)">
                   <ellipse className="pupil" data-r="15.1" cx="63.5" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
               </g>
               <g transform="translate(299 169.13788799999998) scale(1)">
                 <circle cx="-900" cy="0" r="0" fill="#FFFFFF" />
-                <clipPath id="e70052140a18">
+                <clipPath id="e12302430a18">
                   <circle cx="-900" cy="0" r="0" />
                 </clipPath>
-                <g clipPath="url(#e70052140a18)">
+                <g clipPath="url(#e12302430a18)">
                   <ellipse className="pupil" data-r="0.0" cx="-900.0" cy="0" rx="0.0" ry="0.0" fill="#7A130C" />
                 </g>
                 <circle cx="900" cy="0" r="0" fill="#FFFFFF" />
-                <clipPath id="e70052141a18">
+                <clipPath id="e12302431a18">
                   <circle cx="900" cy="0" r="0" />
                 </clipPath>
-                <g clipPath="url(#e70052141a18)">
+                <g clipPath="url(#e12302431a18)">
                   <ellipse className="pupil" data-r="0.0" cx="900.0" cy="0" rx="0.0" ry="0.0" fill="#7A130C" />
                 </g>
                 <path d="M-42.8 49.6L-38.3 53.9L-32.1 58.7L-26.8 61.7L-19.9 64.6L-14.7 65.9L-8.6 66.6L-1.1 66.5L4.9 65.5L12.5 63.3L20.7 59.8L28.7 55.3L37.0 49.5L44.9 43.0L49.2 38.9L50.4 37.0L51.1 34.9L51.5 31.9L51.3 29.6L50.6 27.5L49.5 25.5L48.1 23.8L46.3 22.4L44.3 21.3L42.1 20.7L39.1 20.5L36.9 20.9L33.5 22.5L23.0 31.2L18.7 34.4L12.5 38.2L8.6 40.1L3.2 42.2L-1.7 43.4L-6.1 43.7L-8.8 43.5L-12.8 42.7L-18.0 40.4L-21.9 37.7L-28.6 31.2L-31.1 29.6L-34.8 28.6L-38.5 28.8L-42.0 30.2L-44.3 32.1L-46.1 34.5L-47.3 38.0L-47.5 41.0L-46.8 43.9L-45.4 46.6Z" fill="#FFFFFF" />
@@ -223,7 +223,7 @@ export default function About({ v }) {
               <path d="M457.7 275.9L452.5 279.5L449.5 282.5L445.9 287.7L443.7 293.7L443.0 300.0L443.3 304.2L445.1 310.3L448.2 315.9L454.1 321.8L459.7 324.9L463.7 326.3L482.6 330.0L495.9 334.2L507.5 339.4L516.9 345.3L524.4 351.7L533.0 362.3L537.2 370.0L541.3 382.5L542.8 395.5L542.5 404.9L541.1 413.7L538.6 422.9L535.3 431.3L531.1 439.2L526.1 446.6L520.5 452.9L516.6 453.5L512.3 455.1L506.4 459.0L503.2 462.6L499.4 469.5L469.7 474.3L467.2 475.5L465.2 477.4L463.7 479.7L462.9 482.3L462.8 485.7L463.8 489.0L465.9 491.7L468.7 493.7L473.4 494.7L485.7 492.9L487.0 494.1L486.7 495.4L472.8 508.2L470.7 510.9L469.5 514.2L469.5 517.5L470.6 520.8L472.2 523.1L474.9 525.2L478.0 526.3L480.8 526.4L484.1 525.6L487.0 523.7L500.9 510.9L502.3 510.7L503.3 512.3L500.5 524.9L501.4 529.6L503.3 532.5L506.0 534.6L509.9 535.8L513.3 535.6L517.6 533.5L519.5 531.5L520.8 529.2L527.8 500.6L533.0 498.4L537.0 496.0L542.0 491.0L544.4 486.9L546.1 481.5L556.6 471.4L567.7 456.9L572.3 449.2L578.0 437.4L582.5 424.9L584.4 417.7L586.9 402.7L587.6 389.2L587.3 381.6L585.1 366.3L581.3 353.0L578.4 345.6L574.9 338.4L569.7 329.8L560.7 318.0L554.7 311.7L540.9 300.1L524.5 290.0L515.3 285.7L497.0 278.9L486.0 275.8L472.1 273.1L465.8 273.3Z" fill="#FFCB52" />
               <path d="M523.4 449.8L520.5 452.9L514.4 454.2L508.2 457.6L503.3 462.5L499.2 469.6L470.9 473.9L467.2 475.5L464.7 477.9L463.0 481.7L462.8 485.7L464.2 489.6L467.0 492.6L469.4 493.9L472.7 494.7L485.5 492.9L487.1 494.2L486.7 495.4L472.8 508.2L470.7 510.9L469.5 514.1L469.4 516.9L470.3 520.2L472.1 523.0L474.3 524.8L477.4 526.2L480.8 526.4L484.1 525.6L487.0 523.7L500.9 510.9L502.2 510.7L503.3 512.3L500.5 525.0L500.9 528.3L502.0 530.8L504.8 533.9L508.5 535.6L512.6 535.8L516.4 534.3L519.1 532.1L521.0 528.5L527.8 500.7L535.1 497.3L540.5 492.8L544.4 486.9L546.1 481.5L549.6 478.4" fill="none" stroke="#CF2E24" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', lineHeight: '1.1', color: '#CF2E24' }}>Waffle</span>
+            <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>Waffle</span>
           </button>
         </div>
       </div>

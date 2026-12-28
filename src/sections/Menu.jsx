@@ -5,10 +5,10 @@ export default function Menu({ v }) {
       <div style={{ width: '100%', maxWidth: '1280px', margin: '0 auto', boxSizing: 'border-box', padding: '0 clamp(24px, 4vw, 56px)', display: 'flex', flexDirection: 'column', gap: '24px' }}>
         <h2 style={{ margin: '0', fontFamily: "'Bagel Fat One', 'Arial Rounded MT Bold', sans-serif", fontWeight: '400', fontSize: 'clamp(40px, 5.6vw, 76px)', lineHeight: '1.02', textWrap: 'balance', color: '#CF2E24' }}>Menu</h2>
         <div role="tablist" aria-label="Menu" className="mtabs">
-          <button type="button" role="tab" id="tab-waffles" aria-controls="panel-waffles" aria-selected={v.sel_waffles} tabIndex={v.ti_waffles} onClick={v.pick_waffles} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px 8px', border: '0', borderRadius: '999px', background: `${v.bg_waffles}`, color: `${v.fg_waffles}`, fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(19px, 1.9vw, 24px)', lineHeight: '1.1', cursor: 'pointer' }}>Egg waffles</button>
-          <button type="button" role="tab" id="tab-snacks" aria-controls="panel-snacks" aria-selected={v.sel_snacks} tabIndex={v.ti_snacks} onClick={v.pick_snacks} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px 8px', border: '0', borderRadius: '999px', background: `${v.bg_snacks}`, color: `${v.fg_snacks}`, fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(19px, 1.9vw, 24px)', lineHeight: '1.1', cursor: 'pointer' }}>Snacks</button>
-          <button type="button" role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected={v.sel_tea} tabIndex={v.ti_tea} onClick={v.pick_tea} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px 8px', border: '0', borderRadius: '999px', background: `${v.bg_tea}`, color: `${v.fg_tea}`, fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(19px, 1.9vw, 24px)', lineHeight: '1.1', cursor: 'pointer' }}>Tea and boba</button>
-          <button type="button" role="tab" id="tab-ice" aria-controls="panel-ice" aria-selected={v.sel_ice} tabIndex={v.ti_ice} onClick={v.pick_ice} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px 8px', border: '0', borderRadius: '999px', background: `${v.bg_ice}`, color: `${v.fg_ice}`, fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(19px, 1.9vw, 24px)', lineHeight: '1.1', cursor: 'pointer' }}>Freezes and shakes</button>
+          <button type="button" role="tab" id="tab-waffles" aria-controls="panel-waffles" aria-selected={v.sel_waffles} tabIndex={v.ti_waffles} onClick={v.pick_waffles} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px', border: '0', borderRadius: '999px', background: `${v.bg_waffles}`, color: `${v.fg_waffles}`, fontFamily: 'inherit', fontWeight: '600', fontSize: '20px', lineHeight: '1.1', cursor: 'pointer' }}>Egg waffles</button>
+          <button type="button" role="tab" id="tab-snacks" aria-controls="panel-snacks" aria-selected={v.sel_snacks} tabIndex={v.ti_snacks} onClick={v.pick_snacks} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px', border: '0', borderRadius: '999px', background: `${v.bg_snacks}`, color: `${v.fg_snacks}`, fontFamily: 'inherit', fontWeight: '600', fontSize: '20px', lineHeight: '1.1', cursor: 'pointer' }}>Snacks</button>
+          <button type="button" role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected={v.sel_tea} tabIndex={v.ti_tea} onClick={v.pick_tea} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px', border: '0', borderRadius: '999px', background: `${v.bg_tea}`, color: `${v.fg_tea}`, fontFamily: 'inherit', fontWeight: '600', fontSize: '20px', lineHeight: '1.1', cursor: 'pointer' }}>Tea and boba</button>
+          <button type="button" role="tab" id="tab-ice" aria-controls="panel-ice" aria-selected={v.sel_ice} tabIndex={v.ti_ice} onClick={v.pick_ice} onKeyDown={v.tabKeys} className="mtab" style={{ minHeight: '58px', padding: '6px 24px', border: '0', borderRadius: '999px', background: `${v.bg_ice}`, color: `${v.fg_ice}`, fontFamily: 'inherit', fontWeight: '600', fontSize: '20px', lineHeight: '1.1', cursor: 'pointer' }}>Freezes and shakes</button>
         </div>
         <div className="mpanels">
           <div role="tabpanel" id="panel-waffles" aria-labelledby="tab-waffles" className="mpanel" tabIndex="0" data-on={v.on_waffles} style={{ borderRadius: '32px', background: '#FFF7EC', overflow: 'hidden' }}>
@@ -40,33 +40,33 @@ export default function Menu({ v }) {
                 </g>
                 <g transform="translate(300 124.13788799999998) scale(1)">
                   <circle cx="-48.4" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e37079860a7">
+                  <clipPath id="e13575100a7">
                     <circle cx="-48.4" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e37079860a7)">
+                  <g clipPath="url(#e13575100a7)">
                     <ellipse className="pupil" data-r="15.1" cx="-33.3" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <circle cx="48.4" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e37079861a7">
+                  <clipPath id="e13575101a7">
                     <circle cx="48.4" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e37079861a7)">
+                  <g clipPath="url(#e13575101a7)">
                     <ellipse className="pupil" data-r="15.1" cx="63.5" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                 </g>
                 <g transform="translate(299 169.13788799999998) scale(1)">
                   <circle cx="-900" cy="0" r="0" fill="#FFFFFF" />
-                  <clipPath id="e70052140a7">
+                  <clipPath id="e12302430a7">
                     <circle cx="-900" cy="0" r="0" />
                   </clipPath>
-                  <g clipPath="url(#e70052140a7)">
+                  <g clipPath="url(#e12302430a7)">
                     <ellipse className="pupil" data-r="0.0" cx="-900.0" cy="0" rx="0.0" ry="0.0" fill="#7A130C" />
                   </g>
                   <circle cx="900" cy="0" r="0" fill="#FFFFFF" />
-                  <clipPath id="e70052141a7">
+                  <clipPath id="e12302431a7">
                     <circle cx="900" cy="0" r="0" />
                   </clipPath>
-                  <g clipPath="url(#e70052141a7)">
+                  <g clipPath="url(#e12302431a7)">
                     <ellipse className="pupil" data-r="0.0" cx="900.0" cy="0" rx="0.0" ry="0.0" fill="#7A130C" />
                   </g>
                   <path d="M-42.8 49.6L-38.3 53.9L-32.1 58.7L-26.8 61.7L-19.9 64.6L-14.7 65.9L-8.6 66.6L-1.1 66.5L4.9 65.5L12.5 63.3L20.7 59.8L28.7 55.3L37.0 49.5L44.9 43.0L49.2 38.9L50.4 37.0L51.1 34.9L51.5 31.9L51.3 29.6L50.6 27.5L49.5 25.5L48.1 23.8L46.3 22.4L44.3 21.3L42.1 20.7L39.1 20.5L36.9 20.9L33.5 22.5L23.0 31.2L18.7 34.4L12.5 38.2L8.6 40.1L3.2 42.2L-1.7 43.4L-6.1 43.7L-8.8 43.5L-12.8 42.7L-18.0 40.4L-21.9 37.7L-28.6 31.2L-31.1 29.6L-34.8 28.6L-38.5 28.8L-42.0 30.2L-44.3 32.1L-46.1 34.5L-47.3 38.0L-47.5 41.0L-46.8 43.9L-45.4 46.6Z" fill="#FFFFFF" />
@@ -87,15 +87,15 @@ export default function Menu({ v }) {
               <ul style={{ listStyle: 'none', margin: '0', padding: '0' }}>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Original</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.75</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.75</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Chocolate</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.75</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.75</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Chocolate chip</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$8.50</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$8.50</span>
                 </li>
               </ul>
             </div>
@@ -114,18 +114,18 @@ export default function Menu({ v }) {
                 <path d="M238.0 238.0L255.2 243.7L269.0 247.0L286.2 249.4L300.0 250.0L317.2 249.1L331.0 247.0L344.8 243.7L362.0 238.0M244.0 394.0L259.6 399.3L272.0 402.2L287.6 404.5L300.0 405.0L312.4 404.5L328.0 402.2L340.4 399.3L356.0 394.0" fill="none" stroke="#FFF7EC" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
                 <g transform="translate(300 130) scale(1)">
                   <circle cx="-43" cy="0" r="27" fill="#FFFFFF" />
-                  <clipPath id="e22135790a9">
+                  <clipPath id="e77344860a9">
                     <circle cx="-43" cy="0" r="27" />
                   </clipPath>
-                  <g clipPath="url(#e22135790a9)">
+                  <g clipPath="url(#e77344860a9)">
                     <ellipse className="pupil" data-r="14.0" cx="-29.0" cy="0" rx="16.7" ry="21.6" fill="#7A130C" />
                   </g>
                   <path d="M-62 -40Q-43 -54 -24 -39" fill="none" stroke="#FFF7EC" strokeWidth="6.5" strokeLinecap="round" />
                   <circle cx="43" cy="0" r="27" fill="#FFFFFF" />
-                  <clipPath id="e22135791a9">
+                  <clipPath id="e77344861a9">
                     <circle cx="43" cy="0" r="27" />
                   </clipPath>
-                  <g clipPath="url(#e22135791a9)">
+                  <g clipPath="url(#e77344861a9)">
                     <ellipse className="pupil" data-r="14.0" cx="57.0" cy="0" rx="16.7" ry="21.6" fill="#7A130C" />
                   </g>
                   <path d="M24 -46Q43 -65 62 -46" fill="none" stroke="#FFF7EC" strokeWidth="6.5" strokeLinecap="round" />
@@ -147,18 +147,18 @@ export default function Menu({ v }) {
               <ul style={{ listStyle: 'none', margin: '0', padding: '0' }}>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Curry fish balls</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$6.50</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$6.50</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Rice roll</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$6.75</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$6.75</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>
                     Fin soup
                     <span style={{ display: 'block', fontSize: '17px', fontWeight: '500' }}>shredded pork, mushroom, chicken broth</span>
                   </span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.25</span>
                 </li>
               </ul>
             </div>
@@ -192,18 +192,18 @@ export default function Menu({ v }) {
                 <circle cx="375" cy="394" r="12.5" fill="#CF2E24" />
                 <g transform="translate(300 232) scale(1)">
                   <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e55186050a11">
+                  <clipPath id="e63268320a11">
                     <circle cx="-48" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e55186050a11)">
+                  <g clipPath="url(#e63268320a11)">
                     <ellipse className="pupil" data-r="15.1" cx="-63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                   <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e55186051a11">
+                  <clipPath id="e63268321a11">
                     <circle cx="48" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e55186051a11)">
+                  <g clipPath="url(#e63268321a11)">
                     <ellipse className="pupil" data-r="15.1" cx="32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
@@ -227,31 +227,31 @@ export default function Menu({ v }) {
               <ul style={{ listStyle: 'none', margin: '0', padding: '0' }}>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Milk tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$6.50</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$6.50</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Hong Kong milk tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.00</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.00</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Malt milk tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Almond milk tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Coconut milk tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Lychee milk tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.50</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.50</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Lychee green tea</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.50</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.50</span>
                 </li>
               </ul>
             </div>
@@ -268,18 +268,18 @@ export default function Menu({ v }) {
                 <path d="M300.0 114.0L309.2 114.5L323.0 117.4L336.8 122.6L350.5 130.2L364.2 139.9L377.6 151.8L390.7 165.5L403.1 181.0L414.8 198.0L425.3 216.3L434.5 235.6L439.7 248.9L445.9 269.3L448.9 283.1L451.5 303.8L451.9 317.5L450.5 337.8L448.2 350.9L444.7 363.7L440.2 376.0L434.6 387.8L427.9 399.0L420.3 409.5L407.2 423.8L397.4 432.4L386.9 440.1L375.7 446.8L357.9 455.1L345.5 459.4L332.7 462.6L319.7 464.8L300.0 466.0L280.3 464.8L267.3 462.6L254.5 459.4L242.1 455.1L224.3 446.8L213.1 440.1L202.6 432.4L192.8 423.8L179.7 409.5L172.1 399.0L165.4 387.8L159.8 376.0L155.3 363.7L151.8 350.9L149.5 337.8L148.1 317.5L148.5 303.8L151.1 283.1L154.1 269.3L160.3 248.9L165.5 235.6L174.7 216.3L185.2 198.0L196.9 181.0L209.3 165.5L222.4 151.8L235.8 139.9L249.5 130.2L263.2 122.6L277.0 117.4L290.8 114.5Z" fill="#FFCB52" />
                 <g transform="translate(306 272) scale(1)">
                   <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e30282330a13">
+                  <clipPath id="e88032050a13">
                     <circle cx="-48" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e30282330a13)">
+                  <g clipPath="url(#e88032050a13)">
                     <ellipse className="pupil" data-r="15.1" cx="-32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                   <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e30282331a13">
+                  <clipPath id="e88032051a13">
                     <circle cx="48" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e30282331a13)">
+                  <g clipPath="url(#e88032051a13)">
                     <ellipse className="pupil" data-r="15.1" cx="63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
@@ -313,31 +313,31 @@ export default function Menu({ v }) {
               <ul style={{ listStyle: 'none', margin: '0', padding: '0' }}>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Mango freeze</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.50</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.50</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Strawberry freeze</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$7.75</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$7.75</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Mango lychee freeze</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$8.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$8.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Mango coconut freeze</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$8.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$8.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Strawberry peach freeze</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$8.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$8.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Avocado shake</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$8.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$8.25</span>
                 </li>
                 <li style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '24px', padding: '12px 0', borderTop: '3px solid #CF2E24', color: '#7A130C' }}>
                   <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600' }}>Banana strawberry shake</span>
-                  <span style={{ fontFamily: "'Bagel Fat One', sans-serif", fontSize: '24px', lineHeight: '1.1', color: '#CF2E24' }}>$8.25</span>
+                  <span style={{ fontSize: '20px', lineHeight: '1.5', fontWeight: '600', color: '#CF2E24' }}>$8.25</span>
                 </li>
               </ul>
             </div>

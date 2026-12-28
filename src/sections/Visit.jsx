@@ -34,33 +34,33 @@ export default function Visit({ v }) {
                 </g>
                 <g transform="translate(300 124.13788799999998) scale(1)">
                   <circle cx="-48.4" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e37079860a19">
+                  <clipPath id="e13575100a19">
                     <circle cx="-48.4" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e37079860a19)">
+                  <g clipPath="url(#e13575100a19)">
                     <ellipse className="pupil" data-r="15.1" cx="-33.3" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <circle cx="48.4" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e37079861a19">
+                  <clipPath id="e13575101a19">
                     <circle cx="48.4" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e37079861a19)">
+                  <g clipPath="url(#e13575101a19)">
                     <ellipse className="pupil" data-r="15.1" cx="63.5" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                 </g>
                 <g transform="translate(299 169.13788799999998) scale(1)">
                   <circle cx="-900" cy="0" r="0" fill="#FFFFFF" />
-                  <clipPath id="e70052140a19">
+                  <clipPath id="e12302430a19">
                     <circle cx="-900" cy="0" r="0" />
                   </clipPath>
-                  <g clipPath="url(#e70052140a19)">
+                  <g clipPath="url(#e12302430a19)">
                     <ellipse className="pupil" data-r="0.0" cx="-900.0" cy="0" rx="0.0" ry="0.0" fill="#7A130C" />
                   </g>
                   <circle cx="900" cy="0" r="0" fill="#FFFFFF" />
-                  <clipPath id="e70052141a19">
+                  <clipPath id="e12302431a19">
                     <circle cx="900" cy="0" r="0" />
                   </clipPath>
-                  <g clipPath="url(#e70052141a19)">
+                  <g clipPath="url(#e12302431a19)">
                     <ellipse className="pupil" data-r="0.0" cx="900.0" cy="0" rx="0.0" ry="0.0" fill="#7A130C" />
                   </g>
                   <path d="M-42.8 49.6L-38.3 53.9L-32.1 58.7L-26.8 61.7L-19.9 64.6L-14.7 65.9L-8.6 66.6L-1.1 66.5L4.9 65.5L12.5 63.3L20.7 59.8L28.7 55.3L37.0 49.5L44.9 43.0L49.2 38.9L50.4 37.0L51.1 34.9L51.5 31.9L51.3 29.6L50.6 27.5L49.5 25.5L48.1 23.8L46.3 22.4L44.3 21.3L42.1 20.7L39.1 20.5L36.9 20.9L33.5 22.5L23.0 31.2L18.7 34.4L12.5 38.2L8.6 40.1L3.2 42.2L-1.7 43.4L-6.1 43.7L-8.8 43.5L-12.8 42.7L-18.0 40.4L-21.9 37.7L-28.6 31.2L-31.1 29.6L-34.8 28.6L-38.5 28.8L-42.0 30.2L-44.3 32.1L-46.1 34.5L-47.3 38.0L-47.5 41.0L-46.8 43.9L-45.4 46.6Z" fill="#FFFFFF" />
@@ -129,7 +129,7 @@ export default function Visit({ v }) {
           <h2 style={{ margin: '0', fontFamily: "'Bagel Fat One', 'Arial Rounded MT Bold', sans-serif", fontWeight: '400', fontSize: 'clamp(40px, 5.6vw, 76px)', lineHeight: '1.02', textWrap: 'balance', color: '#CF2E24' }}>Come hungry</h2>
           <div style={{ display: 'grid', width: '100%', gap: '16px' }}>
             <div className="shopinfo" style={{ boxSizing: 'border-box', padding: 'var(--card)', borderRadius: '32px', background: '#FFF7EC', color: '#7A130C', fontSize: '20px', lineHeight: '1.5' }}>
-              <h3 style={{ margin: '0 0 8px', fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', lineHeight: '1.1', color: '#CF2E24' }}>Outer Sunset</h3>
+              <h3 style={{ margin: '0 0 8px', fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>Outer Sunset</h3>
               <p style={{ margin: '0', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '600' }}>
                 <span aria-hidden="true" style={{ flex: 'none', width: '13px', height: '13px', borderRadius: '50%', background: `${v.dotA}`, border: '3px solid #CF2E24', boxSizing: 'border-box' }} />
                 <span className="cap">{v.stA}</span>
@@ -142,7 +142,7 @@ export default function Visit({ v }) {
               </div>
             </div>
             <div className="shopinfo" style={{ boxSizing: 'border-box', padding: 'var(--card)', borderRadius: '32px', background: '#FFF7EC', color: '#7A130C', fontSize: '20px', lineHeight: '1.5' }}>
-              <h3 style={{ margin: '0 0 8px', fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', lineHeight: '1.1', color: '#CF2E24' }}>South San Francisco</h3>
+              <h3 style={{ margin: '0 0 8px', fontFamily: "'Bagel Fat One', sans-serif", fontWeight: '400', fontSize: 'clamp(26px, 2.4vw, 32px)', letterSpacing: '.02em', lineHeight: '1.1', color: '#CF2E24' }}>South San Francisco</h3>
               <p style={{ margin: '0', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '600' }}>
                 <span aria-hidden="true" style={{ flex: 'none', width: '13px', height: '13px', borderRadius: '50%', background: `${v.dotB}`, border: '3px solid #CF2E24', boxSizing: 'border-box' }} />
                 <span className="cap">{v.stB}</span>

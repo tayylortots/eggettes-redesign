@@ -10,7 +10,7 @@ footer button:not(.egg):focus-visible,#intro button:focus-visible{outline-color:
 .topbar{gap:32px}.mainnav{display:flex}.navbtn,.navpanel{display:none}
 @media (max-width:720px){.topbar{gap:8px}.mainnav{display:none}.navbtn{display:inline-flex}
 .navpanel[data-open=yes]{display:block;position:absolute;z-index:30;left:0;right:0;top:100%;padding:0 clamp(24px,4vw,56px) 24px;border-radius:0 0 32px 32px;transform-origin:50% 0;animation:navdrop .28s cubic-bezier(.3,1.4,.5,1)}
-.navrow{display:flex;width:100%;box-sizing:border-box;align-items:center;gap:16px;min-height:56px;padding:0;border-top:3px solid #CF2E24!important;font-family:'Bagel Fat One','Arial Rounded MT Bold',sans-serif!important;font-size:24px;line-height:1.1;color:#CF2E24!important}}
+.navrow{display:flex;width:100%;box-sizing:border-box;align-items:center;gap:16px;min-height:56px;padding:0;border-top:3px solid #CF2E24!important;font-family:inherit!important;font-size:20px;font-weight:600;line-height:1.5;color:#CF2E24!important}}
 @media (max-width:360px){.orderbtn{padding:0 16px!important}}
 @keyframes navdrop{from{transform:scaleY(.6);opacity:0}to{transform:none;opacity:1}}
 @keyframes eggfall{0%{transform:translateY(-220px);animation-timing-function:cubic-bezier(.5,0,.9,.6)}56%{transform:translateY(calc(100vh - 100%));animation-timing-function:cubic-bezier(.1,.5,.5,1)}71%{transform:translateY(calc(80vh - 100%));animation-timing-function:cubic-bezier(.5,0,.9,.6)}86%{transform:translateY(calc(100vh - 100%));animation-timing-function:cubic-bezier(.1,.5,.5,1)}93%{transform:translateY(calc(96vh - 100%));animation-timing-function:ease-in}100%{transform:translateY(calc(100vh - 100%))}}
@@ -40,7 +40,7 @@ footer button:not(.egg):focus-visible,#intro button:focus-visible{outline-color:
 @keyframes mhop { from { transform: scale(1.12,.82); } to { transform: none; } }
 @media (max-width: 760px) {
   .mtabs { display: grid; grid-template-columns: 1fr 1fr; }
-  .mtab { padding: 6px 8px 8px !important; }
+  .mtab { padding: 6px 8px !important; }
   .mpanel { flex-direction: column; border-radius: 32px !important; }
   .mpanel[data-on="no"] { display: none; }
   .mart { flex: none; height: 224px; padding: 24px; }
