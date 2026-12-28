@@ -1,10 +1,10 @@
 // Logo, nav, sound toggle, order button.
 export default function Header({ v }) {
   return (
-    <header style={{ background: '#FFF7EC' }}>
-      <div style={{ width: '100%', maxWidth: '1280px', margin: '0 auto', boxSizing: 'border-box', padding: '0 clamp(24px, 4vw, 56px)', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '8px 32px', paddingTop: '16px', paddingBottom: '16px' }}>
+    <header onKeyDown={v.navKeys} ref={v.navRef} style={{ position: 'relative', background: '#FFF7EC' }}>
+      <div className="topbar" style={{ width: '100%', maxWidth: '1280px', margin: '0 auto', boxSizing: 'border-box', padding: '0 clamp(24px, 4vw, 56px)', display: 'flex', alignItems: 'center', paddingTop: '16px', paddingBottom: '16px' }}>
         <a href="#top" aria-label="Eggettes, back to top" style={{ display: 'block', marginRight: 'auto' }}>
-          <svg aria-hidden="true" viewBox="4 -226 1397 303" style={{ display: 'block', width: 'clamp(150px, 40vw, 196px)', height: 'auto' }}>
+          <svg aria-hidden="true" viewBox="4 -226 1397 303" style={{ display: 'block', width: 'clamp(100px, 34vw, 196px)', height: 'auto' }}>
             <path d="M4.3 -85.3L5.0 -71.6L7.3 -57.9L11.1 -45.7L16.6 -34.5L23.3 -25.2L30.7 -17.5L35.0 -13.8L44.3 -7.7L49.1 -5.2L58.9 -1.4L74.9 2.5L91.2 3.7L112.0 2.1L125.8 -0.7L138.2 -4.8L148.3 -10.0L152.9 -13.1L160.6 -20.5L163.4 -24.5L165.6 -29.3L167.6 -37.8L167.7 -43.5L166.0 -54.6L163.3 -61.6L159.5 -67.3L154.7 -72.1L149.0 -75.8L140.1 -78.9L138.5 -80.7L138.0 -82.6L138.4 -85.0L139.9 -87.0L148.5 -90.4L151.9 -92.3L156.5 -96.1L160.1 -101.2L162.3 -107.5L163.2 -114.7L162.8 -122.5L161.1 -130.2L156.3 -140.7L151.8 -146.9L146.1 -152.8L135.9 -160.3L128.3 -164.3L120.0 -167.6L110.5 -170.1L96.5 -171.8L86.2 -171.7L73.6 -170.4L61.8 -167.7L55.8 -165.7L45.6 -161.0L36.4 -155.0L28.1 -147.8L24.1 -143.5L17.8 -135.0L12.5 -125.3L8.5 -114.9L6.9 -108.9L4.9 -97.6ZM109.1 -84.6L111.9 -83.9L113.9 -81.8L114.3 -78.9L113.1 -76.3L110.7 -74.8L97.8 -71.4L85.1 -70.2L76.1 -70.9L69.3 -73.2L67.6 -74.7L66.8 -76.5L66.8 -78.4L67.4 -80.2L68.7 -81.6L71.0 -82.6ZM73.7 -99.3L71.3 -99.8L69.4 -101.4L68.5 -103.7L68.6 -105.7L70.7 -108.5L77.7 -111.3L86.6 -112.6L96.3 -112.0L102.1 -110.0L103.6 -108.7L104.4 -106.9L104.5 -105.0L103.9 -103.1L102.6 -101.7L100.8 -100.8Z" fill="#CF2E24" fillRule="evenodd" />
             <path d="M176.1 22.0L176.5 29.6L178.6 37.3L183.2 46.5L187.9 52.4L196.1 59.2L205.9 65.2L216.0 69.8L227.0 73.3L239.2 75.5L253.3 76.6L268.6 76.4L282.6 74.5L294.8 71.1L301.0 68.5L310.9 62.6L320.0 54.9L327.1 46.3L330.4 41.2L336.1 29.6L340.2 17.5L341.9 10.6L345.4 -11.4L346.4 -27.6L349.5 -131.3L348.8 -137.1L347.0 -142.6L344.2 -147.7L340.2 -152.5L334.6 -156.5L325.2 -159.7L316.7 -160.6L306.1 -159.8L299.8 -157.7L296.3 -155.8L291.6 -151.7L286.0 -143.8L283.9 -142.6L282.0 -142.4L279.4 -143.4L274.8 -148.5L268.3 -153.9L260.3 -158.4L255.9 -160.1L247.7 -161.8L236.1 -162.2L223.7 -160.2L212.7 -155.9L206.8 -152.4L197.6 -144.5L193.4 -139.6L189.5 -133.6L184.0 -121.2L181.8 -113.5L180.2 -105.3L178.5 -88.0L179.1 -69.8L181.0 -59.4L182.4 -54.3L184.2 -49.5L188.3 -41.5L193.2 -34.4L198.6 -28.4L210.2 -19.7L211.1 -18.0L211.3 -16.1L210.6 -13.8L208.8 -12.2L201.6 -10.5L195.9 -8.3L191.7 -5.7L186.5 -0.9L183.0 3.5L179.0 10.6L176.7 17.8ZM235.5 -3.2L233.7 -4.8L232.8 -7.6L233.6 -10.4L235.4 -12.1L237.3 -12.6L250.4 -13.6L258.7 -16.0L266.0 -19.9L269.1 -22.3L274.1 -27.5L276.3 -28.7L279.7 -28.4L282.1 -25.9L282.5 -23.5L281.9 -18.2L279.1 -9.6L274.7 -3.8L268.3 0.8L261.4 2.9L252.7 2.9L244.9 1.1ZM238.8 -87.2L238.6 -93.4L239.4 -96.7L240.8 -99.1L244.8 -102.0L251.4 -103.6L265.3 -103.4L275.0 -101.4L278.0 -100.1L280.2 -98.3L281.7 -95.9L282.5 -93.1L282.2 -86.3L280.3 -81.7L276.4 -78.6L270.0 -76.7L258.2 -76.2L248.7 -77.5L245.3 -78.9L242.2 -80.9L239.7 -84.3Z" fill="#CF2E24" fillRule="evenodd" />
             <path d="M364.3 16.0L365.2 23.6L367.8 31.1L373.1 39.9L378.2 45.6L386.8 51.7L397.0 57.0L407.4 61.0L418.6 63.6L431.0 65.0L445.1 65.1L460.4 63.8L474.1 61.0L486.1 56.7L492.1 53.7L501.6 47.1L510.1 38.8L516.6 29.7L519.5 24.4L524.4 12.4L527.6 0.1L528.9 -6.9L530.8 -29.1L530.7 -45.3L526.6 -149.0L525.4 -154.7L523.2 -160.1L520.1 -165.0L515.8 -169.5L509.9 -173.1L500.4 -175.6L491.8 -176.0L481.3 -174.4L475.1 -171.9L471.7 -169.7L467.3 -165.3L462.3 -157.0L460.4 -155.7L458.5 -155.3L455.7 -156.2L450.8 -161.0L444.0 -165.9L435.7 -169.8L431.1 -171.2L422.8 -172.4L411.3 -171.9L399.0 -169.1L388.3 -164.0L382.7 -160.1L374.1 -151.6L370.2 -146.4L366.8 -140.2L362.2 -127.4L360.5 -119.6L359.4 -111.3L359.0 -93.9L360.9 -75.8L363.4 -65.5L365.2 -60.6L367.4 -55.8L372.0 -48.2L377.4 -41.4L383.2 -35.9L395.4 -28.0L396.4 -26.4L396.8 -24.5L396.2 -22.1L394.5 -20.4L387.5 -18.2L381.9 -15.6L377.9 -12.7L373.1 -7.6L369.9 -2.9L366.4 4.5L364.6 11.8ZM421.8 -13.3L419.8 -14.7L418.7 -17.4L419.1 -19.9L421.0 -22.1L422.9 -22.8L435.9 -24.7L444.0 -27.6L451.0 -32.1L453.9 -34.7L458.6 -40.2L460.7 -41.6L464.1 -41.5L466.7 -39.2L467.3 -36.8L467.0 -31.5L464.8 -22.7L460.9 -16.6L454.7 -11.6L448.0 -9.0L439.4 -8.4L431.5 -9.6ZM419.2 -97.3L418.6 -103.4L419.2 -106.8L420.3 -109.3L424.1 -112.4L430.7 -114.5L444.5 -115.3L454.4 -114.0L457.4 -112.9L459.8 -111.3L461.4 -108.9L462.4 -106.2L462.6 -99.4L460.9 -94.7L457.3 -91.3L451.1 -89.0L439.3 -87.7L429.7 -88.4L426.2 -89.4L423.1 -91.3L420.3 -94.4Z" fill="#CF2E24" fillRule="evenodd" />
@@ -29,7 +29,7 @@ export default function Header({ v }) {
             </g>
           </svg>
         </a>
-        <nav aria-label="Main" className="mainnav" style={{ display: 'flex', flexWrap: 'wrap', marginLeft: '-8px' }}>
+        <nav aria-label="Main" className="mainnav">
           <a href="#menu" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>Menu</a>
           <a href="#about" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>About</a>
           <a href="#visit" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>Visit</a>
@@ -41,8 +41,31 @@ export default function Header({ v }) {
             </svg>
           </button>
         </nav>
-        <button type="button" onClick={v.openOrder} aria-haspopup="dialog" className="orderbtn" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: '54px', padding: '0 24px', borderRadius: '999px', background: '#CF2E24', color: '#FFF7EC', fontSize: '20px', fontWeight: '600', textDecoration: 'none', border: '0', fontFamily: 'inherit', cursor: 'pointer', minHeight: '48px', padding: '0 24px', fontSize: '20px' }}>Order to go</button>
+        <button type="button" onClick={v.openOrder} aria-haspopup="dialog" className="orderbtn" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: '54px', padding: '0 24px', borderRadius: '999px', background: '#CF2E24', color: '#FFF7EC', fontSize: '20px', fontWeight: '600', textDecoration: 'none', border: '0', fontFamily: 'inherit', cursor: 'pointer', minHeight: '48px', padding: '0 24px', whiteSpace: 'nowrap' }}>Order to go</button>
+        <button type="button" id="navbtn" className="navbtn" onClick={v.toggleNav} aria-label="Site menu" aria-expanded={v.navAria} aria-controls="navpanel" style={{ width: '48px', height: '48px', marginRight: '-8px', padding: '0', border: '0', borderRadius: '999px', background: 'none', cursor: 'pointer', alignItems: 'center', justifyContent: 'center' }}>
+          <svg aria-hidden="true" viewBox="0 0 32 32" style={{ display: 'block', width: '32px', height: '32px' }} fill="none" stroke="#CF2E24" strokeWidth="4" strokeLinecap="round">
+            <g style={{ display: `${v.navShut}` }}>
+              <path d="M4 7.5H28M4 16H28M4 24.5H28" />
+            </g>
+            <g style={{ display: `${v.navOpen}` }}>
+              <path d="M7 7L25 25M25 7L7 25" />
+            </g>
+          </svg>
+        </button>
       </div>
+      <nav id="navpanel" aria-label="Main" className="navpanel" data-open={v.navIs} style={{ background: '#FFF7EC' }}>
+        <a href="#menu" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>Menu</a>
+        <a href="#about" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>About</a>
+        <a href="#visit" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>Visit</a>
+        <button className="navrow" type="button" onClick={v.toggleSound} style={{ border: '0', background: 'none', cursor: 'pointer', fontFamily: 'inherit', color: 'inherit' }}>
+          <svg aria-hidden="true" viewBox="0 0 32 28" style={{ display: 'block', width: '32px', height: '28px' }} fill="none" stroke="#CF2E24" strokeWidth="2.8" strokeLinecap="round">
+            <path d="M4 11.2Q4 9.6 5.6 9.6H9L15.2 4.7Q17 3.5 17 5.8V22.2Q17 24.5 15.2 23.3L9 18.4H5.6Q4 18.4 4 16.8Z" fill="#CF2E24" stroke="none" />
+            <path d="M21 10.2Q23.4 14 21 17.8M25 6.8Q29.6 14 25 21.2" style={{ display: `${v.waveOn}` }} />
+            <path d="M21.6 10.4L28.4 17.6M28.4 10.4L21.6 17.6" style={{ display: `${v.waveOff}` }} />
+          </svg>
+          <span>{v.soundLabel}</span>
+        </button>
+      </nav>
     </header>
   );
 }

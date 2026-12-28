@@ -20,7 +20,7 @@ export default function Hero({ v }) {
       </button>
       <div className="g2" style={{ width: '100%', maxWidth: '1280px', margin: '0 auto', boxSizing: 'border-box', padding: '0 clamp(24px, 4vw, 56px)', alignItems: 'flex-end', paddingTop: 'var(--gut)' }}>
         <div style={{ flex: '1 1 400px', minWidth: '0', paddingBottom: 'var(--gut)', display: 'flex', flexDirection: 'column', gap: '24px', alignItems: 'flex-start' }}>
-          <h1 style={{ margin: '0', maxWidth: '6.2em', fontFamily: "'Bagel Fat One', 'Arial Rounded MT Bold', sans-serif", fontWeight: '400', fontSize: 'clamp(60px, 9.4vw, 132px)', lineHeight: '1.02', color: '#CF2E24' }}>Pull off a piece.</h1>
+          <h1 style={{ margin: '0', maxWidth: '6.2em', fontFamily: "'Bagel Fat One', 'Arial Rounded MT Bold', sans-serif", fontWeight: '400', fontSize: 'clamp(min(60px, 15.4vw), 9.4vw, 132px)', lineHeight: '1.02', color: '#CF2E24' }}>Pull off a piece.</h1>
           <p style={{ margin: '0', maxWidth: '22em', fontSize: 'clamp(20px, 2vw, 24px)', lineHeight: '1.5', color: '#7A130C' }}>Hong Kong egg waffles, boba and snacks in the Outer Sunset and South San Francisco.</p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '20px', lineHeight: '1.5', color: '#7A130C' }}>
             <a href="#visit" style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#7A130C', textDecoration: 'none' }}>
@@ -69,18 +69,18 @@ export default function Hero({ v }) {
               <path d="M300.0 114.0L309.2 114.5L323.0 117.4L336.8 122.6L350.5 130.2L364.2 139.9L377.6 151.8L390.7 165.5L403.1 181.0L414.8 198.0L425.3 216.3L434.5 235.6L439.7 248.9L445.9 269.3L448.9 283.1L451.5 303.8L451.9 317.5L450.5 337.8L448.2 350.9L444.7 363.7L440.2 376.0L434.6 387.8L427.9 399.0L420.3 409.5L407.2 423.8L397.4 432.4L386.9 440.1L375.7 446.8L357.9 455.1L345.5 459.4L332.7 462.6L319.7 464.8L300.0 466.0L280.3 464.8L267.3 462.6L254.5 459.4L242.1 455.1L224.3 446.8L213.1 440.1L202.6 432.4L192.8 423.8L179.7 409.5L172.1 399.0L165.4 387.8L159.8 376.0L155.3 363.7L151.8 350.9L149.5 337.8L148.1 317.5L148.5 303.8L151.1 283.1L154.1 269.3L160.3 248.9L165.5 235.6L174.7 216.3L185.2 198.0L196.9 181.0L209.3 165.5L222.4 151.8L235.8 139.9L249.5 130.2L263.2 122.6L277.0 117.4L290.8 114.5Z" fill="#FFCB52" />
               <g transform="translate(306 272) scale(1)">
                 <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e16291920a2">
+                <clipPath id="e30282330a2">
                   <circle cx="-48" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e16291920a2)">
+                <g clipPath="url(#e30282330a2)">
                   <ellipse className="pupil" data-r="15.1" cx="-32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                 <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                <clipPath id="e16291921a2">
+                <clipPath id="e30282331a2">
                   <circle cx="48" cy="0" r="29" />
                 </clipPath>
-                <g clipPath="url(#e16291921a2)">
+                <g clipPath="url(#e30282331a2)">
                   <ellipse className="pupil" data-r="15.1" cx="63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                 </g>
                 <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />

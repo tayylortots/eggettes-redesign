@@ -7,7 +7,12 @@ footer button:not(.egg):focus-visible,#intro button:focus-visible{outline-color:
 .skiplink{position:absolute;left:12px;top:-120px;z-index:40;padding:12px 24px;border-radius:999px;background:#7A130C;color:#FFF7EC;font-size:20px;font-weight:600}.skiplink:focus{top:12px}
 @media (forced-colors:active){button,.mpanel{border:2px solid ButtonBorder!important}[aria-selected=true]{forced-color-adjust:none}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-.mainnav{order:2}.orderbtn{order:3}@media (max-width:720px){.mainnav{order:4;width:100%}}
+.topbar{gap:32px}.mainnav{display:flex}.navbtn,.navpanel{display:none}
+@media (max-width:720px){.topbar{gap:8px}.mainnav{display:none}.navbtn{display:inline-flex}
+.navpanel[data-open=yes]{display:block;position:absolute;z-index:30;left:0;right:0;top:100%;padding:0 clamp(24px,4vw,56px) 24px;border-radius:0 0 32px 32px;transform-origin:50% 0;animation:navdrop .28s cubic-bezier(.3,1.4,.5,1)}
+.navrow{display:flex;width:100%;box-sizing:border-box;align-items:center;gap:16px;min-height:56px;padding:0;border-top:3px solid #CF2E24!important;font-family:'Bagel Fat One','Arial Rounded MT Bold',sans-serif!important;font-size:24px;line-height:1.1;color:#CF2E24!important}}
+@media (max-width:360px){.orderbtn{padding:0 16px!important}}
+@keyframes navdrop{from{transform:scaleY(.6);opacity:0}to{transform:none;opacity:1}}
 @keyframes eggfall{0%{transform:translateY(-220px);animation-timing-function:cubic-bezier(.5,0,.9,.6)}56%{transform:translateY(calc(100vh - 100%));animation-timing-function:cubic-bezier(.1,.5,.5,1)}71%{transform:translateY(calc(80vh - 100%));animation-timing-function:cubic-bezier(.5,0,.9,.6)}86%{transform:translateY(calc(100vh - 100%));animation-timing-function:cubic-bezier(.1,.5,.5,1)}93%{transform:translateY(calc(96vh - 100%));animation-timing-function:ease-in}100%{transform:translateY(calc(100vh - 100%))}}
 @keyframes spinl{from{transform:rotate(200deg)}to{transform:rotate(-16deg)}}
 @keyframes spinr{from{transform:rotate(-220deg)}to{transform:rotate(14deg)}}
@@ -19,7 +24,7 @@ footer button:not(.egg):focus-visible,#intro button:focus-visible{outline-color:
 @keyframes lift{from{transform:none}to{transform:translateY(calc(-100% - 104px))}}
 @keyframes slam{from{transform:scale(.2) rotate(-14deg);opacity:0}40%{opacity:1}to{transform:none;opacity:1}}
 @keyframes hop{from{transform:translateY(12vmin) scale(.7);opacity:0}to{transform:none;opacity:1}}
-@media (prefers-reduced-motion:reduce){button{transition:none!important}#intro,#intro *,.ordercard{animation:none!important}}
+@media (prefers-reduced-motion:reduce){button{transition:none!important}.navpanel,#intro,#intro *,.ordercard{animation:none!important}}
 
 .g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gut); }
 #top { --sec: 96px; --gut: 64px; --card: 32px; --card2: 24px; }

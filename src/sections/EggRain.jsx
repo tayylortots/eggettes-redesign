@@ -11,18 +11,18 @@ export default function EggRain({ v }) {
                   <path d="M0.0 -176.0L9.2 -175.5L23.0 -172.6L36.8 -167.4L50.5 -159.8L64.2 -150.1L77.6 -138.2L90.7 -124.5L103.1 -109.0L114.8 -92.0L125.3 -73.7L134.5 -54.4L139.7 -41.1L145.9 -20.7L148.9 -6.9L151.5 13.8L151.9 27.5L150.5 47.8L148.2 60.9L144.7 73.7L140.2 86.0L134.6 97.8L127.9 109.0L120.3 119.5L107.2 133.8L97.4 142.4L86.9 150.1L75.7 156.8L57.9 165.1L45.5 169.4L32.7 172.6L19.7 174.8L0.0 176.0L-19.7 174.8L-32.7 172.6L-45.5 169.4L-57.9 165.1L-75.7 156.8L-86.9 150.1L-97.4 142.4L-107.2 133.8L-120.3 119.5L-127.9 109.0L-134.6 97.8L-140.2 86.0L-144.7 73.7L-148.2 60.9L-150.5 47.8L-151.9 27.5L-151.5 13.8L-148.9 -6.9L-145.9 -20.7L-139.7 -41.1L-134.5 -54.4L-125.3 -73.7L-114.8 -92.0L-103.1 -109.0L-90.7 -124.5L-77.6 -138.2L-64.2 -150.1L-50.5 -159.8L-36.8 -167.4L-23.0 -172.6L-9.2 -175.5Z" fill="#FFCB52" />
                   <g transform="translate(4 -14) scale(1.12)">
                     <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                    <clipPath id="e44649950a33">
+                    <clipPath id="e11383200a33">
                       <circle cx="-48" cy="0" r="29" />
                     </clipPath>
-                    <g clipPath="url(#e44649950a33)">
+                    <g clipPath="url(#e11383200a33)">
                       <ellipse className="pupil" data-r="15.1" cx="-32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                     </g>
                     <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                     <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                    <clipPath id="e44649951a33">
+                    <clipPath id="e11383201a33">
                       <circle cx="48" cy="0" r="29" />
                     </clipPath>
-                    <g clipPath="url(#e44649951a33)">
+                    <g clipPath="url(#e11383201a33)">
                       <ellipse className="pupil" data-r="15.1" cx="63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                     </g>
                     <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />

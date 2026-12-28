@@ -96,7 +96,7 @@ batch = () => {
   this.setState({ batch: { drops, calm, pun: puns[this.punAt] } }); [523, 659, 784, 1047].forEach((f, n) => this.note(f, f, n * 0.09, 0.22, 0.1));
   clearTimeout(this.batchT); this.batchT = setTimeout(() => this.setState({ batch: null }), 4600);
 };
-componentWillUnmount() { clearInterval(this.setT); window.removeEventListener('resize', this.settling); if (this.intro) this.intro.removeEventListener('animationstart', this.settling); this.cues = []; this.release(); if (this.io) this.io.disconnect(); clearTimeout(this.batchT); clearTimeout(this.pokeT); cancelAnimationFrame(this.tf); cancelAnimationFrame(this.sp); cancelAnimationFrame(this.raf); }
+componentWillUnmount() { clearInterval(this.setT); window.removeEventListener('resize', this.settling); document.removeEventListener('pointerdown', this.navOut); document.removeEventListener('focusin', this.navOut); if (this.intro) this.intro.removeEventListener('animationstart', this.settling); this.cues = []; this.release(); if (this.io) this.io.disconnect(); clearTimeout(this.batchT); clearTimeout(this.pokeT); cancelAnimationFrame(this.tf); cancelAnimationFrame(this.sp); cancelAnimationFrame(this.raf); }
 // ---- sound: tiny synth crackles, only ever after a tap
 audio = () => {
   if (!this.state.sound) return null;
@@ -120,7 +120,12 @@ note = (f0, f1, at, len, vol) => {
 };
 buzz = (ms) => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
 // ---- order to go
-openOrder = (ev) => { this.opener = ev.currentTarget; this.setState({ ordering: true }); setTimeout(() => { const a = this.el && this.el.querySelector('.ordercard a'); if (a) a.focus({ preventScroll: true }); }, 60); };
+openOrder = (ev) => { this.closeNav(); this.opener = ev.currentTarget; this.setState({ ordering: true }); setTimeout(() => { const a = this.el && this.el.querySelector('.ordercard a'); if (a) a.focus({ preventScroll: true }); }, 60); };
+navRef = (el) => { this.nav = el; };
+toggleNav = () => { this.setState((s) => ({ nav: !s.nav })); };
+closeNav = () => { if (this.state.nav) this.setState({ nav: false }); };
+navKeys = (ev) => { if (ev.key === 'Escape' && this.state.nav) { this.closeNav(); const b = this.nav && this.nav.querySelector('.navbtn'); if (b) b.focus(); } };
+navOut = (ev) => { if (this.state.nav && this.nav && !ev.composedPath().includes(this.nav)) this.closeNav(); };
 closeOrder = () => { this.setState({ ordering: false }); if (this.opener) this.opener.focus({ preventScroll: true }); };
 stay = (ev) => ev.stopPropagation();
 orderKeys = (ev) => {
@@ -152,7 +157,7 @@ sayIt = (i) => {
 componentDidMount() {
   try { window.speechSynthesis && window.speechSynthesis.getVoices(); } catch (e) {}
   // the frame can get its real height after the page mounts, so keep looking for a moment and on resize
-  this.settling(); window.addEventListener('resize', this.settling);
+  this.settling(); window.addEventListener('resize', this.settling); document.addEventListener('pointerdown', this.navOut); document.addEventListener('focusin', this.navOut);
   this.intro = this.el && this.el.querySelector('#intro'); if (this.intro) this.intro.addEventListener('animationstart', this.settling);
 }
 settling = () => {
@@ -444,6 +449,7 @@ renderVals() {
   const v = { eggs, message, root: this.root, look: this.look, reset: this.freshBatch, skip: this.skip, replay: this.replay, ordering: !!this.state.ordering, openOrder: this.openOrder, closeOrder: this.closeOrder, stay: this.stay, orderKeys: this.orderKeys,
     waffleRef: this.waffleRef, eggMove: this.eggMove, eggUp: this.eggUp,
     say0: () => this.sayIt(0), say1: () => this.sayIt(1), say2: () => this.sayIt(2), sayAll: () => this.sayIt(-1),
+    navRef: this.navRef, toggleNav: this.toggleNav, closeNav: this.closeNav, navKeys: this.navKeys, navAria: this.state.nav ? 'true' : 'false', navIs: this.state.nav ? 'yes' : 'no', navOpen: this.state.nav ? 'inline' : 'none', navShut: this.state.nav ? 'none' : 'inline',
     sayNote: this.state.note, toggleSound: () => this.setState((s) => ({ sound: !s.sound })), soundLabel: this.state.sound ? 'Sound on' : 'Sound off', soundOn: this.state.sound ? 'true' : 'false', waveOn: this.state.sound ? 'inline' : 'none', waveOff: this.state.sound ? 'none' : 'inline',
     signRef: this.signRef, grab: this.grab, tug: this.tug, letGo: this.letGo, pullSign: this.pullSign,
     drops: this.state.batch ? this.state.batch.drops : [], found: this.state.batch ? this.state.batch.pun : '',
