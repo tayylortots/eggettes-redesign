@@ -33,18 +33,18 @@ export default function OrderDialog({ v }) {
                 <circle cx="375" cy="394" r="12.5" fill="#CF2E24" />
                 <g transform="translate(300 232) scale(1)">
                   <circle cx="-48" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e63268320a35">
+                  <clipPath id="e21961310a35">
                     <circle cx="-48" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e63268320a35)">
+                  <g clipPath="url(#e21961310a35)">
                     <ellipse className="pupil" data-r="15.1" cx="-63.1" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <path d="M-67 -42Q-48 -56 -29 -41" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />
                   <circle cx="48" cy="0" r="29" fill="#FFFFFF" />
-                  <clipPath id="e63268321a35">
+                  <clipPath id="e21961311a35">
                     <circle cx="48" cy="0" r="29" />
                   </clipPath>
-                  <g clipPath="url(#e63268321a35)">
+                  <g clipPath="url(#e21961311a35)">
                     <ellipse className="pupil" data-r="15.1" cx="32.9" cy="0" rx="18.0" ry="23.2" fill="#7A130C" />
                   </g>
                   <path d="M29 -48Q48 -67 67 -48" fill="none" stroke="#CF2E24" strokeWidth="6.5" strokeLinecap="round" />

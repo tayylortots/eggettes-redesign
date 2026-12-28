@@ -30,9 +30,9 @@ export default function Header({ v }) {
           </svg>
         </a>
         <nav aria-label="Main" className="mainnav">
-          <a href="#menu" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>Menu</a>
           <a href="#about" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>About</a>
-          <a href="#visit" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>Visit</a>
+          <a href="#menu" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>Menu</a>
+          <a href="#visit" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 8px', color: '#CF2E24', fontSize: '20px', fontWeight: '600', textDecoration: 'none' }}>Contact</a>
           <button type="button" onClick={v.toggleSound} aria-label="Sound" aria-pressed={v.soundOn} title={v.soundLabel} style={{ width: '48px', height: '44px', padding: '0', border: '0', background: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>
             <svg aria-hidden="true" viewBox="0 0 32 28" style={{ display: 'block', width: '32px', height: '28px' }} fill="none" stroke="#CF2E24" strokeWidth="2.8" strokeLinecap="round">
               <path d="M4 11.2Q4 9.6 5.6 9.6H9L15.2 4.7Q17 3.5 17 5.8V22.2Q17 24.5 15.2 23.3L9 18.4H5.6Q4 18.4 4 16.8Z" fill="#CF2E24" stroke="none" />
@@ -54,9 +54,9 @@ export default function Header({ v }) {
         </button>
       </div>
       <nav id="navpanel" aria-label="Main" className="navpanel" data-open={v.navIs} style={{ background: '#FFF7EC' }}>
-        <a href="#menu" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>Menu</a>
         <a href="#about" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>About</a>
-        <a href="#visit" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>Visit</a>
+        <a href="#menu" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>Menu</a>
+        <a href="#visit" onClick={v.closeNav} className="navrow" style={{ color: '#CF2E24', textDecoration: 'none' }}>Contact</a>
         <button className="navrow" type="button" onClick={v.toggleSound} style={{ border: '0', background: 'none', cursor: 'pointer', fontFamily: 'inherit', color: 'inherit' }}>
           <svg aria-hidden="true" viewBox="0 0 32 28" style={{ display: 'block', width: '32px', height: '28px' }} fill="none" stroke="#CF2E24" strokeWidth="2.8" strokeLinecap="round">
             <path d="M4 11.2Q4 9.6 5.6 9.6H9L15.2 4.7Q17 3.5 17 5.8V22.2Q17 24.5 15.2 23.3L9 18.4H5.6Q4 18.4 4 16.8Z" fill="#CF2E24" stroke="none" />
